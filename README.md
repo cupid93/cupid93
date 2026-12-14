@@ -6,5 +6,5 @@
 ![LUA](https://img.shields.io/badge/lua-%23323330.svg?style=for-the-badge&logo=lua&logoColor=%3e0989)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=cupid93&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=wage347&theme=dark&hide_border=false)<br/>
+![](https://streak-stats.demolab.com/?user=cupid93&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=cupid93&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
